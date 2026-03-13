@@ -1,0 +1,25 @@
+<div class="container d-flex align-items-center justify-content-center vh-100">
+    <div class="login-card shadow-lg">
+        <!-- Back Button -->
+        <button class="back-btn" (click)="navigateToBack()">
+            <i class="fas fa-arrow-left"></i>
+        </button>
+
+        <h2 class="text-center mb-4">
+            <img src="assets/images/logo-sm.svg" class="logo" alt="ERP Logo" height="75"> SUPERMart ERP
+        </h2>
+
+        <form (ngSubmit)="onSubmit()">
+            <div class="mb-3">
+                <label for="username" class="form-label">Email:</label>
+                <input type="email" id="email" class="form-control" [(ngModel)]="loginData.email" name="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Password:</label>
+                <input type="password" id="password" class="form-control" [(ngModel)]="loginData.password" name="password" required>
+            </div>
+            <p class="text-center">New User?<a (click)="navigateToRegister()">&nbsp;Register Now</a></p>
+            <button type="submit" class="btn btn-gradient w-100"> Login</button>
+        </form>
+    </div>
+</div>

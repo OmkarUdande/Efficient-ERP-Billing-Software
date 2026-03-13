@@ -1,0 +1,29 @@
+<!-- Page Title -->
+          <div class="row">
+            <div class="col-12">
+              <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                <h4 class="mb-sm-0 font-size-18">Yearly Report</h4>
+                <div class="page-title-right">
+                  <ol class="breadcrumb m-0">
+                    <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboard</a></li>
+                    <li class="breadcrumb-item active">Yearly Report</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Financial Year Dropdown -->
+          <!-- Financial Year Dropdown using Template Reference -->
+          <div class="dropdown">
+            <div class="permissions-content">
+              <h2>🔑 Yearly Analysis</h2>
+              <p>Year wise report access privileges and financial reports.</p>
+              <label for="financialYear">Select Financial Year:</label>
+              <select id="financialYear" #yearSelect (change)="selectYear(yearSelect.value)">
+                <option *ngFor="let year of financialYears" [value]="year">{{ year }}</option>
+              </select>
+            </div>
+
+
+
+          </div>

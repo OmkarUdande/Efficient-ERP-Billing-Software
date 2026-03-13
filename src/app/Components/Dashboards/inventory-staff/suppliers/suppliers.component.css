@@ -1,0 +1,116 @@
+/* Manage Suppliers */
+.supplier-management-section {
+    padding: 20px;
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+.supplier-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Supplier Table */
+.supplier-table-container {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.supplier-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #333;
+}
+
+.supplier-table th, .supplier-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid white;
+}
+
+.supplier-table th {
+    background: #007bff;
+    color: white;
+}
+
+/* Status Indicator */
+.status {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.status.active {
+    color: green;
+}
+
+.status.delayed {
+    color: red;
+}
+
+/* Contact Button */
+.contact-btn {
+    background: #28a745;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+
+.contact-btn:hover {
+    background: #218838;
+}
+
+/* Supplier Contact Panel */
+.supplier-contact-panel {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    color: black;
+}
+
+.new-supplier-btn {
+    background: #ff9800;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+.new-supplier-btn:hover {
+    background: #e68a00;
+}
+
+/* Delivery Tracking */
+.delivery-status {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    color: black;
+}
+
+.delivery-status ul {
+    list-style: none;
+    padding: 0;
+}
+
+.delivery-status li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Manage Suppliers Ends*/

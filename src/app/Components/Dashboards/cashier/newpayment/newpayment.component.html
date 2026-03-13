@@ -1,0 +1,87 @@
+ <!-- Page Title start -->
+              <div class="row">
+                <div class="col-12">
+                  <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                    <h4 class="mb-sm-0 font-size-18">New Payment Processing</h4>
+
+                    <div class="page-title-right">
+                      <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboard</a></li>
+                        <li class="breadcrumb-item active">New Payment Processing</li>
+                      </ol>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+              <!-- Page Title End-->
+
+              <div class="cashier-window">
+                <h2 class="cashier-title">🛒 Supermarket Checkout</h2>
+
+                <!-- Product Entry Section -->
+                <div class="product-entry">
+                  <label for="product-name">Product Name:</label>
+                  <input type="text" id="product-name" placeholder="Enter product name">
+
+                  <label for="product-qty">Quantity:</label>
+                  <input type="number" id="product-qty" placeholder="Enter quantity">
+
+                  <label for="product-price">Price ($):</label>
+                  <input type="number" id="product-price" placeholder="Enter price per unit">
+
+                  <button class="add-product-btn">➕ Add Product</button>
+                </div>
+
+                <!-- Product List Table -->
+                <div class="checkout-table">
+                  <h3>🛍️ Product List</h3>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Product Name</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Total</th>
+                        <th>Remove</th>
+                      </tr>
+                    </thead>
+                    <tbody id="product-list">
+                      <tr>
+                        <td>Apples</td>
+                        <td>2</td>
+                        <td>$3.00</td>
+                        <td>$6.00</td>
+                        <td><button class="remove-btn">❌</button></td>
+                      </tr>
+                      <tr>
+                        <td>Milk</td>
+                        <td>1</td>
+                        <td>$5.00</td>
+                        <td>$5.00</td>
+                        <td><button class="remove-btn">❌</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <!-- Total Amount -->
+                <div class="total-amount">
+                  <h3>💵 Total: <span id="total-price">$11.00</span></h3>
+                </div>
+
+                <!-- Payment Processing -->
+                <div class="payment-options">
+                  <h3>💳 Select Payment Method</h3>
+                  <select id="payment-method">
+                    <option value="credit-card">Credit Card</option>
+                    <option value="debit-card">Debit Card</option>
+                    <option value="upi">UPI</option>
+                    <option value="cash">Cash</option>
+                  </select>
+                  <button class="process-payment-btn">💵 Process Payment</button>
+                </div>
+              </div>
+
+
+

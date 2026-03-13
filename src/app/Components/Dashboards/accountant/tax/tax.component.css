@@ -1,0 +1,135 @@
+
+/* Tax  */
+.tax-compliance-section {
+    padding: 20px;
+    background: linear-gradient(135deg, #424242, #212121);
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+/* Title */
+.tax-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Tax Summary Grid */
+.tax-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.tax-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-size: 18px;
+    color: black; /* Ensuring black text for readability */
+}
+
+/* Status Indicators */
+.tax-card.tax-paid {
+    border-left: 6px solid green;
+}
+
+.tax-card.tax-due {
+    border-left: 6px solid orange;
+}
+
+.tax-card.compliance {
+    border-left: 6px solid blue;
+}
+
+/* Tax Table */
+.tax-table-container {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    color: black; /* Ensuring readable text */
+}
+
+.tax-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tax-table th, .tax-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    color: black;
+}
+
+.tax-table th {
+    background: #007bff;
+    color: white;
+}
+
+/* Tax Status Indicators */
+.status {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.status.pending {
+    color: orange;
+}
+
+.status.paid {
+    color: green;
+}
+
+.status.overdue {
+    color: red;
+}
+
+/* Pay Tax Button */
+.pay-tax-btn {
+    background: #ff9800;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+
+.pay-tax-btn:hover {
+    background: #e68a00;
+}
+
+/* Compliance Documents */
+.compliance-documents {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    text-align: center;
+    color: black;
+}
+
+.upload-doc-btn {
+    background: #28a745;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+.upload-doc-btn:hover {
+    background: #218838;
+}
+
+/* Tax  Ends*/

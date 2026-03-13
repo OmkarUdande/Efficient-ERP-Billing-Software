@@ -1,0 +1,168 @@
+
+/* Profit and loss */
+.profit-loss-section {
+    padding: 20px;
+    background: linear-gradient(135deg, #0d47a1, #1976d2);
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Summary Grid */
+.pl-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.pl-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-size: 18px;
+}
+
+/* Red & Green Indicators */
+.pl-card.profit {
+    border-left: 6px solid green;
+    color: green;
+}
+
+.pl-card.loss {
+    border-left: 6px solid red;
+    color: red;
+}
+
+.pl-card.revenue {
+    border-left: 6px solid blue;
+}
+
+.pl-card.expenses {
+    border-left: 6px solid orange;
+}
+
+/* Profit & Loss Table */
+.profit-loss-section {
+    padding: 30px;
+    background: linear-gradient(135deg, #002147, #0044a3);
+    border-radius: 12px;
+    max-width: 1000px;
+    margin: auto;
+    color: white;
+    text-align: center;
+}
+
+/* Title Styling */
+.section-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+/* Summary Grid */
+.pl-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Card Styling */
+.pl-card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    font-size: 20px;
+    backdrop-filter: blur(10px);
+}
+
+/* Red & Green Indicators */
+.pl-card.profit {
+    border-left: 8px solid #2ecc71;
+    color: #2ecc71;
+}
+
+.pl-card.loss {
+    border-left: 8px solid #e74c3c;
+    color: #e74c3c;
+}
+
+.pl-card.revenue {
+    border-left: 8px solid #3498db;
+    color: #3498db;
+}
+
+.pl-card.expenses {
+    border-left: 8px solid #f39c12;
+    color: #f39c12;
+}
+
+/* Profit & Loss Table */
+.pl-table-container {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 25px;
+    backdrop-filter: blur(8px);
+}
+
+.pl-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+}
+
+.pl-table th, .pl-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    color:black;
+}
+
+.pl-table th {
+    background: rgba(0, 123, 255, 0.6);
+    color: white;
+}
+
+/* Profit & Loss Text */
+.profit-text {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.loss-text {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Performance Trend */
+.pl-trend {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    margin-top: 25px;
+    backdrop-filter: blur(8px);
+}
+
+.pl-trend img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    opacity: 0.9;
+}
+
+/* Profit and loss Ends*/

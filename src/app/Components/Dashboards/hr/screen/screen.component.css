@@ -1,0 +1,136 @@
+
+/* applicant  */
+.applicant-screening-section {
+    padding: 20px;
+    background: linear-gradient(135deg, #1565C0, #0D47A1);
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+/* Title */
+.screening-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Search & Filters */
+.screening-filters {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.screening-filters input, .screening-filters select {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin: 0 10px;
+}
+
+.apply-filter-btn {
+    background: #ff9800;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+.apply-filter-btn:hover {
+    background: #e68a00;
+}
+
+/* Screening Table */
+.screening-table-container {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.screening-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #333;
+}
+
+.screening-table th, .screening-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.screening-table th {
+    background: #007bff;
+    color: white;
+}
+
+/* Application Status Indicators */
+.status {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.status.shortlisted {
+    color: green;
+}
+
+.status.under-review {
+    color: orange;
+}
+
+.status.rejected {
+    color: red;
+}
+
+/* Review Button */
+.review-btn {
+    background: #28a745;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+
+.review-btn:hover {
+    background: #218838;
+}
+
+/* Applicant Actions */
+.applicant-actions {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    text-align: center;
+    color: black;
+}
+
+.add-applicant-btn {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+.add-applicant-btn:hover {
+    background: #0056b3;
+}
+
+/* applicant  ends*/

@@ -1,0 +1,79 @@
+   <div class="row">
+                <div class="col-12">
+                  <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                    <h4 class="mb-sm-0 font-size-18">Applicant Screening</h4>
+                    <div class="page-title-right">
+                      <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboard</a></li>
+                        <li class="breadcrumb-item active">Applicant Screening</li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="applicant-screening-section">
+                <h2 class="screening-title">📝 Applicant Screening</h2>
+
+                <!-- Search & Filters -->
+                <div class="screening-filters">
+                  <input type="text" id="search-applicant" placeholder="🔍 Search by name or job position">
+
+                  <select id="filter-status">
+                    <option value="all">All Applications</option>
+                    <option value="shortlisted">Shortlisted</option>
+                    <option value="under-review">Under Review</option>
+                    <option value="rejected">Rejected</option>
+                  </select>
+
+                  <button class="apply-filter-btn">🔄 Apply Filters</button>
+                </div>
+
+                <!-- Applicant Screening Table -->
+                <div class="screening-table-container">
+                  <table class="screening-table">
+                    <thead>
+                      <tr>
+                        <th>Applicant ID</th>
+                        <th>Name</th>
+                        <th>Position Applied</th>
+                        <th>Experience</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>APP001</td>
+                        <td>Michael Smith</td>
+                        <td>Software Engineer</td>
+                        <td>3 Years</td>
+                        <td class="status shortlisted">Shortlisted</td>
+                        <td><button class="review-btn">📄 Review</button></td>
+                      </tr>
+                      <tr>
+                        <td>APP002</td>
+                        <td>Sarah Johnson</td>
+                        <td>HR Specialist</td>
+                        <td>5 Years</td>
+                        <td class="status under-review">Under Review</td>
+                        <td><button class="review-btn">📄 Review</button></td>
+                      </tr>
+                      <tr>
+                        <td>APP003</td>
+                        <td>David Williams</td>
+                        <td>Finance Analyst</td>
+                        <td>2 Years</td>
+                        <td class="status rejected">Rejected</td>
+                        <td>❌</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <!-- Applicant Actions -->
+                <div class="applicant-actions">
+                  <h3>➕ Add New Applicant</h3>
+                  <button class="add-applicant-btn">📤 Upload Resume</button>
+                </div>
+              </div>

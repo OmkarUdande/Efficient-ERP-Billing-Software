@@ -1,0 +1,153 @@
+
+/* attendance */
+.attendance-leave-section {
+    padding: 20px;
+    background: linear-gradient(135deg, #1E88E5, #0D47A1);
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+/* Title */
+.attendance-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Attendance Summary Grid */
+.attendance-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.attendance-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-size: 18px;
+    color: black; /* Ensuring black text */
+}
+
+/* Status Indicators */
+.attendance-card.present {
+    border-left: 6px solid green;
+}
+
+.attendance-card.on-leave {
+    border-left: 6px solid orange;
+}
+
+.attendance-card.absent {
+    border-left: 6px solid red;
+}
+
+/* Attendance Table */
+.attendance-table-container {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    color: black;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.attendance-table th, .attendance-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    color: black;
+}
+
+.attendance-table th {
+    background: #007bff;
+    color: white;
+}
+
+/* Attendance Status */
+.status {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.status.present {
+    color: green;
+}
+
+.status.on-leave {
+    color: orange;
+}
+
+.status.absent {
+    color: red;
+}
+
+/* Leave Requests */
+.leave-requests {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    text-align: center;
+    color: black;
+}
+
+.leave-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.leave-table th, .leave-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    color: black;
+}
+
+.leave-table th {
+    background: #007bff;
+    color: white;
+}
+
+/* Leave Status */
+.status.pending {
+    color: orange;
+}
+
+.status.approved {
+    color: green;
+
+}
+
+.status.rejected {
+    color: red;
+}
+
+/* Approve Button */
+.approve-btn {
+    background: #28a745;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+.approve-btn:hover {
+    background: #218838;
+}
+
+/* attendance ends*/

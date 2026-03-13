@@ -1,0 +1,149 @@
+
+/* Payments */
+.payments-section {
+    padding: 20px;
+    background: linear-gradient(135deg, #1565C0, #0D47A1);
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+/* Title */
+.payments-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Payments Grid */
+.payments-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.payments-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-size: 18px;
+    color: black; /* Ensuring black text on white background */
+}
+
+/* Status Indicators */
+.payments-card.received {
+    border-left: 6px solid green;
+}
+
+.payments-card.pending {
+    border-left: 6px solid orange;
+}
+
+.payments-card.refunded {
+    border-left: 6px solid red;
+}
+
+/* Payments Table */
+.payments-table-container {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    color: black; /* Ensuring readable text */
+}
+
+.payments-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.payments-table th, .payments-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    color: black;
+}
+
+.payments-table th {
+    background: #007bff;
+    color: white;
+}
+
+/* Payment Status */
+.status {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.status.completed {
+    color: green;
+}
+
+.status.pending {
+    color: orange;
+}
+
+.status.failed {
+    color: red;
+}
+
+/* Refund Button */
+.refund-btn {
+    background: #ff9800;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+
+.refund-btn:hover {
+    background: #e68a00;
+}
+
+/* Payment Actions */
+.payments-actions {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    text-align: center;
+    color: black;
+}
+
+.payments-actions label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+.payments-actions input, .payments-actions select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.process-payment-btn {
+    background: #28a745;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    border: none;
+}
+
+.process-payment-btn:hover {
+    background: #218838;
+}
+
+/* Payments Ends */

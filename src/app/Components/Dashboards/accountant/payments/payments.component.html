@@ -1,0 +1,93 @@
+  <!-- Page Title -->
+              <div class="row">
+                <div class="col-12">
+                  <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                    <h4 class="mb-sm-0 font-size-18">Manage Payments</h4>
+                    <div class="page-title-right">
+                      <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboard</a></li>
+                        <li class="breadcrumb-item active">Manage Payments</li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="payments-section">
+                <h2 class="payments-title">💳 Manage Payments</h2>
+
+                <!-- Payment Overview Cards -->
+                <div class="payments-summary-grid">
+                  <div class="payments-card received">
+                    <h3>Total Payments Received</h3>
+                    <p><strong>$45,000</strong></p>
+                  </div>
+
+                  <div class="payments-card pending">
+                    <h3>Pending Payments</h3>
+                    <p><strong>$5,000</strong></p>
+                  </div>
+
+                  <div class="payments-card refunded">
+                    <h3>Total Refunds Processed</h3>
+                    <p><strong>$2,500</strong></p>
+                  </div>
+                </div>
+
+                <!-- Payment Transactions Table -->
+                <div class="payments-table-container">
+                  <table class="payments-table">
+                    <thead>
+                      <tr>
+                        <th>Transaction ID</th>
+                        <th>Customer Name</th>
+                        <th>Amount</th>
+                        <th>Payment Method</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>PAY001</td>
+                        <td>John Doe</td>
+                        <td>$250</td>
+                        <td>Credit Card</td>
+                        <td class="status completed">Completed</td>
+                        <td><button class="refund-btn">🔄 Refund</button></td>
+                      </tr>
+                      <tr>
+                        <td>PAY002</td>
+                        <td>Jane Smith</td>
+                        <td>$150</td>
+                        <td>UPI</td>
+                        <td class="status pending">Pending</td>
+                        <td><button class="refund-btn">🔄 Refund</button></td>
+                      </tr>
+                      <tr>
+                        <td>PAY003</td>
+                        <td>Emily Johnson</td>
+                        <td>$100</td>
+                        <td>Cash</td>
+                        <td class="status failed">Failed</td>
+                        <td><button class="refund-btn">🔄 Refund</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <!-- Payment Actions -->
+                <div class="payments-actions">
+                  <h3>🛠 Payment Processing</h3>
+                  <label for="transaction-id">Enter Transaction ID:</label>
+                  <input type="text" id="transaction-id" placeholder="Enter transaction ID">
+
+                  <label for="payment-action">Select Action:</label>
+                  <select id="payment-action">
+                    <option value="refund">Process Refund</option>
+                    <option value="retry">Retry Payment</option>
+                  </select>
+
+                  <button class="process-payment-btn">✅ Submit</button>
+                </div>
+              </div>

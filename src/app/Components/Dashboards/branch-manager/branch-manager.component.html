@@ -1,0 +1,120 @@
+<div class="container-fluid">
+  <div class="row">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo-container">
+        <img src="assets/images/logo-sm.svg" alt="Logo" class="logo" height="40">
+        <span class="supermart-text">Managers</span>
+      </div>
+
+      <div class="search-container">
+        <input type="text" class="search-bar" placeholder="Search...">
+        <button class="search-button">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+
+      <div class="profile">
+        <div class="relative">
+          <img src="assets/images/users/avatar-1.jpg"
+            class="w-9 h-9 rounded-full cursor-pointer border-2 border-white shadow-lg hover:ring-2 hover:ring-blue-400 transition"
+            (click)="toggleProfileMenu()" />
+          <div *ngIf="profileMenuVisible"
+            class="absolute right-0 mt-3 w-56 bg-white border border-gray-200 rounded-xl shadow-lg z-50 text-sm text-gray-700 overflow-hidden">
+            <a class="flex items-center gap-2 px-4 py-3 hover:bg-indigo-50 transition-colors">
+              <i class="fas fa-user-circle text-indigo-500"></i>
+              Profile
+            </a>
+            <a class="flex items-center gap-2 px-4 py-3 hover:bg-indigo-50 transition-colors">
+              <i class="fas fa-cog text-indigo-500"></i>
+              Settings
+            </a>
+            <button
+             (click)="navigateToHome()" class="flex items-center gap-2 w-full text-left px-4 py-3 text-red-600 hover:bg-red-50 hover:text-red-700 transition">
+              <i class="fas fa-sign-out-alt"></i>
+              Logout
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+
+    <!-- Sidebar -->
+    <div class="col-2 sidebar" [ngClass]="{'closed': isSidebarClosed}">
+      <div class="dots" (click)="toggleSidebar()">
+        <i class="bi bi-list"></i>
+      </div>
+
+      <!-- Sidebar Buttons -->
+      <div class="button-container" *ngIf="!isSidebarClosed">
+        <button class="sidebar-btn">
+
+          <i data-feather="home"></i>
+          <a (click)="currentView = 'brdashboard'">Dashboard</a>
+
+
+        </button>
+        <button class="sidebar-btn" (click)="toggleMenu('Employee Management')">
+          <span data-key="t-pages">Employee Management</span>
+        </button>
+
+        <ul *ngIf="collapsedMenus['Employee Management']" class="submenu">
+          <li><a (click)="currentView = 'staff'">Staff Details</a></li>
+          <li><a (click)="currentView = 'attendance'">Attendance Tracking</a></li>
+          <li><a (click)="currentView = 'shift'">Shift Scheduling</a></li>
+        </ul>
+
+        <button class="sidebar-btn" (click)="toggleMenu('Transactions & Finance')">
+          <span data-key="t-pages">Transactions & Finance</span>
+        </button>
+
+        <ul *ngIf="collapsedMenus['Transactions & Finance']" class="submenu">
+          <li><a (click)="currentView = 'pay'">Payments</a></li>
+          <li><a (click)="currentView = 'report'">Financial Reports</a></li>
+        </ul>
+        <button class="sidebar-btn"> <a (click)="navigateToHome()" style="color: red;">Log Out</a>
+        </button>
+
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <!-- Main Content -->
+    <div class="col main-content">
+      <div class="main-content" [ngClass]="{'shifted': isSidebarOpen}">
+        <div class="page-content">
+          <div class="container-fluid">
+            <!-- start page title -->
+
+            <!-- end page title -->
+
+
+
+            <!-- Conditional UI Rendering -->
+            <div class="content">
+
+              <!-- Conditional Rendering -->
+              <app-brdashboard *ngIf="currentView === 'brdashboard'"></app-brdashboard>
+              <app-attendance *ngIf="currentView === 'attendance'"></app-attendance>
+              <app-pay *ngIf="currentView === 'pay'"></app-pay>
+              <app-report *ngIf="currentView === 'report'"></app-report>
+              <app-shift *ngIf="currentView === 'shift'"></app-shift>
+              <app-staff *ngIf="currentView === 'staff'"></app-staff>
+
+
+
+
+
+
+
+
+            </div>

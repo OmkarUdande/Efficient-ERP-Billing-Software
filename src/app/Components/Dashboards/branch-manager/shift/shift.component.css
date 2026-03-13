@@ -1,0 +1,54 @@
+/* Shift Schedule */
+.shift-section {
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+.shift-title {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.shift-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.shift-table th, .shift-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.shift-table th {
+    background: green;
+    color: white;
+}
+
+.shift-table td {
+    background: white;
+}
+
+.shift-status {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.shift-status.assigned {
+    color: green;
+}
+
+.shift-status.pending {
+    color: orange;
+}
+
+.shift-status.completed {
+    color: blue;
+}
+
+/* Shift Schedule Ends*/

@@ -1,0 +1,72 @@
+
+/* EOD Summary */
+.sales-summary-section {
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.sales-summary-title {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Sales Summary Grid */
+.sales-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.summary-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.summary-card h3 {
+    color: #333;
+}
+
+/* Sales Chart */
+.sales-chart {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.sales-chart img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Best-Selling Products */
+.best-selling-products {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.best-selling-products ul {
+    list-style: none;
+    padding: 0;
+}
+
+.best-selling-products li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* EOD Summary End*/

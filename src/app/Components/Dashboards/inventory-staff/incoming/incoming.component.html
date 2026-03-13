@@ -1,0 +1,82 @@
+  <!-- Page Title -->
+              <div class="row">
+                <div class="col-12">
+                  <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                    <h4 class="mb-sm-0 font-size-18">Track Incoming Shipments</h4>
+                    <div class="page-title-right">
+                      <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboard</a></li>
+                        <li class="breadcrumb-item active">Track Incoming Shipments</li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="shipment-tracking-section">
+                <h2 class="shipment-title">🚛 Track Incoming Shipments</h2>
+
+                <!-- Shipment Search & Filters -->
+                <div class="shipment-filters">
+                  <input type="text" id="search-shipment" placeholder="🔍 Search by Shipment ID">
+
+                  <select id="filter-status">
+                    <option value="all">All Status</option>
+                    <option value="on-the-way">On the Way</option>
+                    <option value="delayed">Delayed</option>
+                    <option value="delivered">Delivered</option>
+                  </select>
+
+                  <button class="apply-filter-btn">🔄 Apply Filters</button>
+                </div>
+
+                <!-- Shipment Tracking Table -->
+                <div class="shipment-table-container">
+                  <table class="shipment-table">
+                    <thead>
+                      <tr>
+                        <th>Shipment ID</th>
+                        <th>Supplier</th>
+                        <th>Items</th>
+                        <th>Expected Delivery</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>SHIP123</td>
+                        <td>XYZ Dairy Ltd.</td>
+                        <td>Milk, Butter</td>
+                        <td>2025-06-07</td>
+                        <td class="status on-the-way">On the Way</td>
+                        <td><button class="track-btn">📍 Track</button></td>
+                      </tr>
+                      <tr>
+                        <td>SHIP456</td>
+                        <td>JuiceMax Ltd.</td>
+                        <td>Orange Juice, Apple Juice</td>
+                        <td>2025-06-05</td>
+                        <td class="status delayed">Delayed</td>
+                        <td><button class="track-btn">📍 Track</button></td>
+                      </tr>
+                      <tr>
+                        <td>SHIP789</td>
+                        <td>BreadWorks Pvt. Ltd.</td>
+                        <td>Brown Bread, Whole Wheat Bread</td>
+                        <td>2025-06-04</td>
+                        <td class="status delivered">Delivered</td>
+                        <td><button class="track-btn">📍 Track</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <!-- Delivery Updates Panel -->
+                <div class="delivery-updates">
+                  <h3>📢 Latest Updates</h3>
+                  <p><strong>SHIP456:</strong> Delayed due to warehouse processing issues.</p>
+                  <p><strong>SHIP123:</strong> Expected to arrive within 2 days.</p>
+                </div>
+              </div>
+
+

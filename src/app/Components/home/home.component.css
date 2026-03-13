@@ -1,0 +1,340 @@
+/* Global Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: linear-gradient(90deg, #007bff, #0046a8);
+  color: white;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo img {
+  height: 75px;
+}
+h1{
+  font-size: 20px;
+  font-weight: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+  color: #ffdd57;
+}
+
+.download-btn {
+  background-color: #ffdd57;
+  color: black;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.download-btn:hover {
+  transform: scale(1.1);
+  background-color: #f4c542;
+}
+
+/* Main Section */
+main {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 50px;
+}
+
+.intro {
+  max-width: 50%;
+  text-align: left;
+}
+
+.intro h1 {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #0046a8;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.intro p {
+  font-size: 1.2em;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* CTA Buttons */
+.cta-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.try-btn, .video-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.try-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.video-btn {
+  background-color: #333;
+  color: white;
+}
+
+.try-btn:hover, .video-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Software Preview */
+.software-preview {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.software-preview img {
+  width: 45%;
+  border-radius: 10px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.software-preview img:hover {
+  transform: translateY(-5px);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Brand Slider */
+.brand-slider {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 40px 0;
+  background: #f8f8f8;
+}
+
+.swiper {
+  width: 90%;
+  margin: auto;
+}
+
+.swiper-wrapper {
+  display: flex;
+  flex-direction: row;
+}
+
+.brand-slider::before, .brand-slider::after {
+  content: '';
+  position: absolute;
+  width: 150px; /* Wider fade effect */
+  height: 100%;
+  top: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.brand-slider::before {
+  left: 0;
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.8), transparent);
+}
+
+.brand-slider::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(255, 255, 255, 0.8), transparent);
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  padding: 20px;
+  margin: 0 40px; /* Increased gap */
+}
+
+.swiper-slide img {
+  max-width: 120px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.swiper-slide img:hover {
+  transform: scale(1.1);
+}
+
+
+/* End Brand Slider */
+
+/* CSS FOR NAV BAR AND DROP DOWN */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+}
+
+nav ul li {
+  position: relative;
+  display: inline-block;
+  margin-right: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  /* padding: 10px 15px; */
+  display: block;
+  color: white;
+  font-size: 18px;
+}
+
+nav ul li a:hover {
+  background-color: #ffdd57;
+  color: black;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent black */
+  backdrop-filter: blur(8px); /* Blur effect */
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  min-width: 180px;
+  z-index: 1000;
+  padding: 10px;
+  border-radius: 8px; /* Adds rounded corners */
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+.dropdown-content a {
+  color: black;
+  padding: 10px 15px;
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+/* CSS FOR NAV BAR AND DROP DOWN ENDS*/
+.mt-n1 {
+  margin-top: -0.25rem !important;
+}
+.p-2 {
+  background: linear-gradient(135deg, #007bff, #007bff); /* Smooth gradient */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+  border-radius: 8px; /* Rounded corners for a sleek look */
+  padding: 20px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* Elegant shadow effect */
+  transition: all 0.3s ease-in-out; /* Smooth transition */
+}
+.p-2 p {
+  display: none; /* Hide the paragraph by default */
+}
+
+.p-2:hover p {
+  display: block; /* Show the paragraph only on hover */
+}
+
+/* Hover Effect */
+.p-2:hover {
+  transform: scale(1.05); /* Slight zoom effect */
+  background: linear-gradient(135deg, #0056b3, #3399ff); /* Darker gradient */
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.4); /* Stronger glow effect */
+  cursor: pointer;
+  text-shadow: 3px 3px 6px rgba(164, 21, 21, 0.3); /* Enhanced text shadow */
+}
+/* Animation line below header start*/
+
+@keyframes colorChange {
+  0%   { border-color: #ff0000; } /* Bright Red */
+  20%  { border-color: #ff9900; } /* Vivid Orange */
+  40%  { border-color: #ffff00; } /* Electric Yellow */
+  60%  { border-color: #00ff00; } /* Neon Green */
+  80%  { border-color: #0099ff; } /* Vibrant Blue */
+  100% { border-color: #ff00ff; } /* Stunning Magenta */
+}
+
+.animated-line {
+  width: 100%;
+  height: 6px; /* Thicker for better visibility */
+  border-bottom: 6px solid red; /* Default color */
+  animation: colorChange 2.5s infinite alternate; /* Smooth looping */
+  box-shadow: 0px 0px 12px rgba(255, 255, 255, 0.6); /* Soft glowing effect */
+}
+/* animation line below header end */
+.opbtn{
+   display: block;
+  width: 100%;
+  padding: 10px 15px;
+  color: white;
+  background: none; /* Removes default button styling */
+  border: none; /* Removes button borders */
+  text-align: left;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}

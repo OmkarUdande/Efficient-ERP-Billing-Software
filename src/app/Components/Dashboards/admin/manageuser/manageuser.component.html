@@ -1,0 +1,74 @@
+ <!-- Page Title start -->
+          <div class="row">
+            <div class="col-12">
+              <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                <h4 class="mb-sm-0 font-size-18">Dashboard</h4>
+
+                <div class="page-title-right">
+                  <ol class="breadcrumb m-0">
+                    <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboard</a></li>
+                    <li class="breadcrumb-item active">Users Manager</li>
+                  </ol>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <!-- Page Title End-->
+
+          <div class="security-content">
+            <h2>Manage Overall Users</h2>
+            <p>Manage Users for to provide access.</p>
+
+            <!-- Summary Cards -->
+            <div class="stats-container">
+              <div class="stats-card active-users">
+                <h3>👥 Active Users</h3>
+                <p class="count">250</p>
+              </div>
+              <div class="stats-card deactivated-users">
+                <h3>🚫 Deactivated Users</h3>
+                <p class="count">50</p>
+              </div>
+              <div class="stats-card pending-approvals">
+                <h3>📝 Pending Approvals</h3>
+                <p class="count">10</p>
+              </div>
+            </div>
+
+            <!-- User Management Table -->
+            <div class="table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr *ngFor="let user of users; let i = index">
+                    <td>{{ user.name }}</td>
+                    <td>{{ user.email }}</td>
+                    <td>{{ user.role }}</td>
+                    <td>
+                      <span [ngClass]="user.status === 'Active' ? 'status active' : 'status inactive'">
+                        {{ user.status }}
+                      </span>
+                    </td>
+                    <td>
+                      <button
+                        [ngClass]="user.status === 'Active' ? 'btn btn-danger' : 'btn btn-success'">
+                        {{ user.status === 'Active' ? 'Deactivate' : 'Activate' }}
+                      </button>
+                      <button class="btn btn-primary">Edit</button>
+                    </td>
+                  </tr>
+                </tbody>
+
+              </table>
+
+            </div>
+          </div>

@@ -1,0 +1,53 @@
+mat-dialog-content {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(0, 72, 255, 0.9), rgba(0, 198, 255, 0.9)); /* Deep Blue Gradient */
+    backdrop-filter: blur(15px); /* Stronger blur effect */
+    color: white;
+    border-radius: 20px; /* Larger rounded corners */
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5); /* Deep shadow for depth */
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+mat-dialog-content img {
+    width: 80px;
+    filter: drop-shadow(0px 4px 8px rgba(255, 255, 255, 0.4)); /* Brighter shadow */
+}
+
+mat-dialog-content h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 12px;
+    text-shadow: 2px 4px rgba(0, 0, 0, 0.3); /* Stylish text shadow */
+}
+
+mat-dialog-content p {
+    font-size: 18px;
+    margin: 12px 0;
+    opacity: 0.95;
+    letter-spacing: 0.5px;
+}
+
+button[mat-button] {
+    margin-top: 20px;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 12px;
+    color: white;
+    background: linear-gradient(135deg, #0057b8, #009ee2); /* Vibrant blue button */
+    transition: all 0.4s ease-in-out;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+button[mat-button]:hover {
+    background: linear-gradient(135deg, #0040a8, #0080ff);
+    transform: scale(1.08);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* Smooth fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,202 @@
+<div class="homepage">
+  <header>
+    <div class="logo">
+      <img src="assets/images/logo-sm.svg" alt="ERP Logo">
+      <h1 class="text-shadow-lg/30">SUPERMart ERP</h1>
+    </div>
+    <nav>
+      <ul>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Dashboard</a>
+          <div class="dropdown-content">
+            <button class="opbtn" (click)="navigateToAdmin()"><a>Admin</a></button>
+            <button class="opbtn" (click)="navigateToBranchManager()"><a>Branch Manager</a></button>
+            <button class="opbtn" (click)="navigateToCashier()"><a>Cashier</a></button>
+            <button class="opbtn" (click)="navigateToInventory()"><a>Inventory Staff</a></button>
+            <button class="opbtn" (click)="navigateToHR()"><a>Human Resource</a></button>
+            <button class="opbtn" (click)="navigateToAccountant()"><a>Accountant</a></button>
+          </div>
+        </li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Inventory</a>
+          <div class="dropdown-content">
+            <a href="#">Stock Management</a>
+            <a href="#">Order Tracking</a>
+            <a href="#">Supplier Management</a>
+          </div>
+        </li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Billing</a>
+          <div class="dropdown-content">
+            <a href="#">Invoice Generation</a>
+            <a href="#">Payment Processing</a>
+            <a href="#">Billing Reports</a>
+          </div>
+        </li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Reports</a>
+          <div class="dropdown-content">
+            <a href="#">Sales Reports</a>
+            <a href="#">Inventory Reports</a>
+            <a href="#">Customer Reports</a>
+          </div>
+        </li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Customers</a>
+          <div class="dropdown-content">
+            <a href="#">Customer Management</a>
+            <a href="#">Customer Feedback</a>
+            <a href="#">Customer Support</a>
+          </div>
+        </li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Settings</a>
+          <div class="dropdown-content">
+            <a href="#">Profile Settings</a>
+            <a href="#">Account Settings</a>
+            <a href="#">System Settings</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <button class="download-btn" (click)="navigateToLogin()">Get Started</button>
+
+
+
+
+  </header>
+  <div class="code-container">
+
+    <div class="animated-line"></div> <!-- Animated Line Here -->
+
+
+
+  </div>
+
+  <!-- search bar starts -->
+  <!-- SEARCH BAR -->
+  <div class="w-full max-w-3xl mx-auto mt-8 px-4">
+    <div class="flex items-center bg-gradient-to-r from-blue-100/30 via-white/10 to-green-100/30
+              backdrop-blur-md border border-white/20 rounded-full px-6 py-4
+              shadow-lg transition hover:ring-2 hover:ring-blue-400">
+
+      <!-- Multicolor Google-style search icon -->
+      <i class="fas fa-search text-yellow-400 text-lg mr-4 animate-pulse drop-shadow"></i>
+
+      <input type="text" [(ngModel)]="searchTerm" placeholder="Search SuperMart Dashboard..." class="flex-1 bg-transparent outline-none text-blue-900 placeholder-blue-600/80
+             text-lg font-medium tracking-wide" />
+
+
+    </div>
+  </div>
+
+  <!-- RESULTS -->
+  <div *ngIf="filteredResults.length" class="mt-6 px-4 space-y-4 max-w-3xl mx-auto">
+    <div *ngFor="let item of filteredResults"
+      class="bg-white rounded-xl p-4 shadow-xl border-l-4 border-green-500/70 flex items-start gap-4 transition-all duration-200 hover:border-blue-400 hover:scale-[1.01]">
+      <i [class]="item.icon + ' text-2xl text-blue-500 drop-shadow-md'"></i>
+      <div>
+        <h3 class="text-indigo-900 text-lg font-semibold">{{ item.title }}</h3>
+        <p class="text-gray-600 text-sm">{{ item.description }}</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- search bar ends -->
+
+  <main>
+
+    <div class="intro">
+
+      <h1>Efficient ERP Billing Software</h1>
+      <p>Manage all business activities seamlessly—including sales, inventory, customer relations, and accounting—all in
+        one place with our advanced ERP solution.</p>
+      <div class="cta-buttons">
+        <button class="try-btn">Explore Features</button>
+        <button class="video-btn">Go to Testinomials</button>
+      </div>
+    </div>
+    <div class="software-preview">
+      <img src="assets\images\Home\market.webp" alt="ERP Software Preview">
+      <img src="assets\images\Home\supermarket-banner.webp" alt="Mobile ERP Overview">
+    </div>
+
+  </main>
+  <div class="brand-slider">
+    <h2>Trusted Brands</h2>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="assets\images\brands\brand01.png" alt="Brand 1"></div>
+        <div class="swiper-slide"><img src="assets\images\brands\brand02.png" alt="Brand 2"></div>
+        <div class="swiper-slide"><img src="assets\images\brands\brand03.png" alt="Brand 3"></div>
+        <div class="swiper-slide"><img src="assets\images\brands\brand04.png" alt="Brand 4"></div>
+        <div class="swiper-slide"><img src="assets\images\brands\brand05.png" alt="Brand 5"></div>
+        <div class="swiper-slide"><img src="assets\images\brands\brand06.png" alt="Brand 6"></div>
+        <div class="swiper-slide"><img src="assets\images\brands\brand07.png" alt="Brand 7"></div>
+      </div>
+    </div>
+  </div>
+  &nbsp; &nbsp;
+  <!-- Card start -->
+  <div class="mx-auto max-w-md overflow-hidden rounded-xl bg-white shadow-md md:max-w-2xl">
+    <div class="md:flex">
+      <div class="md:shrink-0">
+        <img class="h-48 w-full object-cover md:h-full md:w-48" src="assets\images\Home\market.webp"
+        alt=" Modern building architecture" />
+      </div>
+      <div class="p-8">
+        <div class="text-sm font-semibold tracking-wide text-indigo-500 uppercase">Marketplace Trend</div>
+        <a href="#" class="mt-1 block text-lg leading-tight font-medium text-black hover:underline">
+          Incredible support of Technology
+        </a>
+        <p class="mt-2 text-gray-500">
+          Need to recharge your retail workflow while unlocking powerful insights? SuperMart ERP is your all-in-one destination to streamline operations, manage inventory, and spark smoother sales—all under one digital roof.
+        </p>
+      </div>
+    </div>
+  </div>
+  <!-- Card start -->
+  <br>
+  <div style="grid-template-columns: 1fr 1fr;" class="d-grid gap-3">
+    <div class="p-2">
+      <h3>🛒 Inventory Management</h3>
+      <p>Real-time stock tracking, supplier coordination, and automatic order replenishment.</p>
+    </div>
+
+    <div class="p-2">
+      <h3>💳 Billing & Transactions</h3>
+      <p>Quick checkout process, barcode scanning, and digital payment integration.</p>
+    </div>
+
+    <div class="p-2">
+      <h3>📊 Sales & Reports</h3>
+      <p>Detailed sales analytics with profit tracking and customer insights.</p>
+    </div>
+
+    <div class="p-2">
+      <h3>👥 Customer Loyalty</h3>
+      <p>Personalized promotions, membership programs, and purchase history tracking.</p>
+    </div>
+  </div>
+
+
+
+
+  <footer class="bg-white border-t p-4 flex justify-between items-center text-sm text-gray-600">
+    <span>© 2025 SUPERMart ERP</span>
+    <div class="space-x-4">
+      <a href="#" class="hover:text-indigo-600">Terms</a>
+      <a href="#" class="hover:text-indigo-600">Privacy</a>
+      <a href="#" class="hover:text-indigo-600">Support</a>
+    </div>
+  </footer>
+
+
+</div>

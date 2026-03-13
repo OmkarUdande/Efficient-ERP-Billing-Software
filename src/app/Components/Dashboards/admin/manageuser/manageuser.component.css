@@ -1,0 +1,115 @@
+/* Manage USER CSS STARTS */
+.stats-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stats-card {
+    flex: 1;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 16px;
+    color: #fff;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.active-users { background: #28a745; } /* Green */
+.deactivated-users { background: #dc3545; } /* Red */
+.pending-approvals { background: #ffc107; } /* Yellow */
+
+/* Table Styles */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+thead {
+    background: #007bff;
+    color: white;
+}
+
+.status {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.active { background: #28a745; color: #fff; }
+.inactive { background: #dc3545; color: #fff; }
+
+/* Buttons */
+button {
+    border: none;
+    padding: 8px 12px;
+    margin: 4px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.deactivate-btn { background: #dc3545; color: white; }
+.activate-btn { background: #28a745; color: white; }
+.edit-btn { background: #007bff; color: white; }
+
+.status {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.active {
+  background: #28a745;
+  color: white;
+
+}
+
+.inactive {
+  background: #dc3545;
+  color: white;
+}
+
+button {
+  border: none;
+  padding: 8px 12px;
+  margin: 4px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.deactivate-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.activate-btn {
+  background: #28a745;
+  color: white;
+}
+
+.edit-btn {
+  background: #007bff;
+  color: white;
+}
+.count{
+  font-weight: 400px;
+  font-size: 50px;
+}
+
+/* Manage USER CSS ENDS*/

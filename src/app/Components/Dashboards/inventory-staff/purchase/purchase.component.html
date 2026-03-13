@@ -1,0 +1,79 @@
+  <!-- Page Title -->
+              <div class="row">
+                <div class="col-12">
+                  <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                    <h4 class="mb-sm-0 font-size-18">Purchase Requests</h4>
+                    <div class="page-title-right">
+                      <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboard</a></li>
+                        <li class="breadcrumb-item active">Purchase Requests</li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="purchase-request-section">
+                <h2 class="purchase-title">📝 Purchase Requests</h2>
+
+                <!-- New Purchase Request Form -->
+                <div class="purchase-form">
+                  <label for="item-name">Item Name:</label>
+                  <input type="text" id="item-name" placeholder="Enter item name">
+
+                  <label for="quantity">Quantity Required:</label>
+                  <input type="number" id="quantity" placeholder="Enter quantity">
+
+                  <label for="supplier">Select Supplier:</label>
+                  <select id="supplier">
+                    <option value="xyz-dairy">XYZ Dairy Ltd.</option>
+                    <option value="juicemax">JuiceMax Ltd.</option>
+                    <option value="breadworks">BreadWorks Pvt. Ltd.</option>
+                  </select>
+
+                  <button class="submit-request-btn">📌 Submit Request</button>
+                </div>
+
+                <!-- Purchase Request Table -->
+                <div class="purchase-table-container">
+                  <table class="purchase-table">
+                    <thead>
+                      <tr>
+                        <th>Request ID</th>
+                        <th>Item Name</th>
+                        <th>Quantity</th>
+                        <th>Supplier</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>REQ001</td>
+                        <td>Whole Milk</td>
+                        <td>50</td>
+                        <td>XYZ Dairy Ltd.</td>
+                        <td class="status pending">Pending</td>
+                        <td><button class="approve-btn">✅ Approve</button></td>
+                      </tr>
+                      <tr>
+                        <td>REQ002</td>
+                        <td>Orange Juice</td>
+                        <td>30</td>
+                        <td>JuiceMax Ltd.</td>
+                        <td class="status approved">Approved</td>
+                        <td><button class="approve-btn">✅ Approve</button></td>
+                      </tr>
+                      <tr>
+                        <td>REQ003</td>
+                        <td>Brown Bread</td>
+                        <td>40</td>
+                        <td>BreadWorks Pvt. Ltd.</td>
+                        <td class="status rejected">Rejected</td>
+                        <td><button class="approve-btn">✅ Approve</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+

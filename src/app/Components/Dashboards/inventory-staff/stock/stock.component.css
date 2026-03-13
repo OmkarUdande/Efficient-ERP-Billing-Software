@@ -1,0 +1,198 @@
+/* View Stock Level */
+.stock-level-section {
+    padding: 20px;
+    background: linear-gradient(135deg, #2b5876, #4e4376);
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+.stock-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Search & Filters */
+.stock-filters {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.stock-filters input, .stock-filters select {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin: 0 10px;
+}
+
+.apply-filter-btn {
+    background: #ff9800;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+.apply-filter-btn:hover {
+    background: #e68a00;
+}
+
+/* Stock Table */
+.stock-table-container {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.stock-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #333;
+}
+
+.stock-table th, .stock-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.stock-table th {
+    background: #007bff;
+    color: white;
+}
+
+/* Stock Status Indicators */
+.status {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.status.sufficient {
+    color: green;
+}
+
+.status.low-stock {
+    color: orange;
+}
+
+.status.out-of-stock {
+    color: red;
+}
+
+/* View Stock Level End*/
+/* Restock Alert */
+.restock-alert-section {
+    padding: 20px;
+    background: linear-gradient(135deg, #ff3d00, #d50000);
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+.restock-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Low Stock Notification */
+.low-stock-notification {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Restock Table */
+.restock-table-container {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.restock-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #333;
+}
+
+.restock-table th, .restock-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.restock-table th {
+    background: #007bff;
+    color: white;
+}
+
+/* Restock Priority Status */
+.status {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.status.urgent {
+    color: red;
+}
+
+.status.moderate {
+    color: orange;
+}
+
+/* Restock Button */
+.restock-btn {
+    background: #ff9800;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+
+.restock-btn:hover {
+    background: #e68a00;
+}
+
+/* Supplier Contact Panel */
+.supplier-contact-panel {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    color: black;
+}
+
+.supplier-contact-panel ul {
+    list-style: none;
+    padding: 0;
+}
+
+.supplier-contact-panel li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Restock Alert Ends*/

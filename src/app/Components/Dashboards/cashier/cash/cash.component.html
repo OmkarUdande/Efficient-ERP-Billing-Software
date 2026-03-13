@@ -1,0 +1,80 @@
+<!-- Page Title -->
+              <div class="row">
+                <div class="col-12">
+                  <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                    <h4 class="mb-sm-0 font-size-18">Cash Drawer Management</h4>
+                    <div class="page-title-right">
+                      <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboard</a></li>
+                        <li class="breadcrumb-item active">Cash Drawer Management</li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cash-drawer-section">
+                <h2 class="cash-drawer-title">💰 Cash Drawer Management</h2>
+
+                <!-- Cash Balance Overview -->
+                <div class="cash-balance-card">
+                  <h3>Current Cash Balance</h3>
+                  <p><strong>Available Balance:</strong> <span id="cash-balance">$5,250.00</span></p>
+                  <button class="update-cash-btn">🔄 Update Balance</button>
+                </div>
+
+                <!-- Transaction Log -->
+                <div class="cash-transaction-log">
+                  <h3>📝 Transaction Log</h3>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Transaction ID</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Date & Time</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>TXN101</td>
+                        <td>Cash In</td>
+                        <td>$500</td>
+                        <td class="status completed">Completed</td>
+                        <td>2025-06-04 | 09:15 AM</td>
+                      </tr>
+                      <tr>
+                        <td>TXN102</td>
+                        <td>Cash Out</td>
+                        <td>$250</td>
+                        <td class="status pending">Pending</td>
+                        <td>2025-06-04 | 10:30 AM</td>
+                      </tr>
+                      <tr>
+                        <td>TXN103</td>
+                        <td>Cash In</td>
+                        <td>$300</td>
+                        <td class="status completed">Completed</td>
+                        <td>2025-06-04 | 12:00 PM</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <!-- Cash Adjustment Panel -->
+                <div class="cash-adjustment-panel">
+                  <h3>🔐 Secure Cash Adjustment</h3>
+                  <label for="adjust-type">Transaction Type:</label>
+                  <select id="adjust-type">
+                    <option value="cash-in">Cash In</option>
+                    <option value="cash-out">Cash Out</option>
+                  </select>
+
+                  <label for="adjust-amount">Amount ($):</label>
+                  <input type="number" id="adjust-amount" placeholder="Enter amount">
+
+                  <button class="submit-adjustment-btn">✅ Submit Adjustment</button>
+                </div>
+              </div>
+

@@ -1,0 +1,113 @@
+/* Purchase Request  */
+.purchase-request-section {
+    padding: 20px;
+    background: linear-gradient(135deg, #9c27b0, #6a1b9a);
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+}
+
+.purchase-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Purchase Form */
+.purchase-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.purchase-form label {
+    font-weight: bold;
+}
+
+.purchase-form input, .purchase-form select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.submit-request-btn {
+    background: #ff9800;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+.submit-request-btn:hover {
+    background: #e68a00;
+}
+
+/* Purchase Table */
+.purchase-table-container {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.purchase-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #333;
+}
+
+.purchase-table th, .purchase-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.purchase-table th {
+    background: #007bff;
+    color: white;
+}
+
+/* Status Indicators */
+.status {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.status.pending {
+    color: orange;
+}
+
+.status.approved {
+    color: green;
+}
+
+.status.rejected {
+    color: red;
+}
+
+/* Approve Button */
+.approve-btn {
+    background: #28a745;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+
+.approve-btn:hover {
+    background: #218838;
+}
+
+/* Purchase Request  Ends*/
